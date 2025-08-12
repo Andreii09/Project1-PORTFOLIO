@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+header {
+    background: #D9D9D9;
+    color: Black;
+    padding: 15px 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.frame1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 100px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+span{
+    color: red;
+}
+
+.frame1 .text {
+    font-size: 25px;
+    padding: 50px;
+    flex: 1;
+    min-width: 300px;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+.frame1 img {
+    width: 430px;
+    border-radius: 10px;
+}
+
+.buttons button {
+    padding: 0.7rem 1.5rem;
+    margin-right: 1rem;
+    background: #D9D9D9;
+    border: none;
+    color: black;
+    cursor: pointer;
+}
+
+.frame2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    padding: 50px 100px;
+    flex-wrap: wrap;
+    background: #C5BFBF;
+}
+
+.box {
+  font-size: 20px;
+  width: 650px;
+  height: 650px;
+  padding: 175px;
+  margin: 10px;
+  gap: 100px;
+  background-color: #D9D9D9;
+  color: rgb(0, 0, 0);
+  border-radius: 15px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+  line-height: 30px;
+  box-shadow: 0 4px 6px rgba(117, 114, 114, 0.2);
+}
+
+.box second{
+  background-color: #D9D9D9;
+  border-radius: 10px;
+}
+
+.frame2 .second ul {
+    list-style: none;
+    padding: 0;
+}
+
+.frame3 {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 50px 100px;
+    flex-wrap: wrap;
+}
+
+.card {
+  font-size: 20px;
+  width: 650px;
+  height: 650px;
+  padding: 55px;
+  margin: 10px;
+  gap: 100px;
+  background-color: #D9D9D9;
+  color: rgb(0, 0, 0);
+  border-radius: 15px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+  line-height: 30px;
+  box-shadow: 0 4px 6px rgba(117, 114, 114, 0.2);
+}
+
+.for {
+  background-color: #D9D9D9;
+  border-radius: 10px;
+}
+
+.frame3 img {
+    width: 250px;
+    border-radius: 8px;
+}
+
+.card-buttons button {
+    justify-content: center;
+    margin: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+.frame4 {
+    padding: 150px 100px;
+    background: #AFAFAF;
+    color: #fff;
+    text-align: center;
+}
+
+.contact {
+    color: red;
+} 
+
+.contact-container {
+    display: flex;
+  font-size: 20px;
+  width: 50px;
+  height: 250px;
+  padding: 5px;
+  margin: 10px;
+  gap: 100px;
+  background-color: #D9D9D9;
+  color: rgb(0, 0, 0);
+  border-radius: 15px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+  line-height: 30px;
+  box-shadow: 0 4px 6px rgba(117, 114, 114, 0.2);
+}
+
+.socials p {
+    color: black;
+}
+.socials img {
+    text-align: right;
+    width: 50px;
+    margin: 0.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: #333;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+form input, form textarea {
+    padding: 0.7rem;
+    border: none;
+    border-radius: 4px;
+}
+
+form button {
+    background: #2BA213;
+    color: White;
+    padding: 0.7rem;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Left Side */
+.contact-info {
+    flex: 1;
+    padding: 20px;
+}
+
+.contact-info h2 {
+    margin-bottom: 10px;
+    color: #ff4d4d;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.contact-info img {
+    max-width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.contact-info img:hover {
+    transform: scale(1.05);
+}
+
+/* Right Side */
+.contact-form {
+    flex: 1;
+    padding: 20px;
+    background-color: #fafafa;
+}
+
+.contact-form h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #21cf38;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #e63e3e;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .contact-section {
+        flex-direction: column;
+    }
+}
